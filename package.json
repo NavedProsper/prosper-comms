@@ -1,0 +1,21 @@
+{
+  "name": "prosper-comms",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Prosper Overseas – AI Mailing & WhatsApp Communication Dashboard",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w server & npm run dev -w web",
+    "build": "npm run build -w server && npm run build -w web",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
+    "start": "npm run start -w server",
+    "import:sheet": "npm run import:sheet -w server --",
+    "create:user": "npm run create:user -w server --"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  }
+}
